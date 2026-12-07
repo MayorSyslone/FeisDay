@@ -1,0 +1,502 @@
+Fixsort,Competition,Overall Count,Gender,Level,Type,Age,Option Choice,Option Choice Count
+1000,3000,4,Boys & Girls,Advanced Beginner thru Prizewinner Charity,Treble Reel,Under 12 All,,
+1005,3001,1,Boys & Girls,Advanced Beginner thru Prizewinner Charity,Treble Reel,12 & Over,,
+1010,3002,7,Boys & Girls,Prelim & Champ Charity,Treble Reel,Under 12 All,,
+1015,3003,6,Boys & Girls,Prelim & Champ Charity,Treble Reel,12 & Over,,
+2000,1000,0,Boys & Girls,Special Needs,Dancers Choice,All Ages,,
+2010,100,10,Boys & Girls,PreBeginner,Reel,Under 07 All,,
+2020,206RL,11,Boys & Girls,Beginner,Reel,Under 06 All,,
+2030,206LJ,9,Boys & Girls,Beginner,Light Jig,Under 06 All,,
+2040,206SJ,4,Boys & Girls,Beginner,Slip Jig,Under 06 All,,
+2050,206SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 06 All,,
+2060,207RL,6,Boys & Girls,Beginner,Reel,Under 07,,
+2070,207LJ,7,Boys & Girls,Beginner,Light Jig,Under 07,,
+2080,207SJ,5,Boys & Girls,Beginner,Slip Jig,Under 07,,
+2090,207SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 07,,
+2100,208RL,4,Boys & Girls,Beginner,Reel,Under 08,,
+2110,208LJ,3,Boys & Girls,Beginner,Light Jig,Under 08,,
+2120,208SJ,3,Boys & Girls,Beginner,Slip Jig,Under 08,,
+2130,208SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 08,,
+2140,209RL,3,Boys & Girls,Beginner,Reel,Under 09,,
+2150,209LJ,3,Boys & Girls,Beginner,Light Jig,Under 09,,
+2160,209SJ,0,Boys & Girls,Beginner,Slip Jig,Under 09,,
+2170,209SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 09,,
+2180,210RL,2,Boys & Girls,Beginner,Reel,Under 10,,
+2190,210LJ,2,Boys & Girls,Beginner,Light Jig,Under 10,,
+2200,210SJ,1,Boys & Girls,Beginner,Slip Jig,Under 10,,
+2210,210SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 10,,
+2220,211RL,1,Boys & Girls,Beginner,Reel,Under 11,,
+2230,211LJ,1,Boys & Girls,Beginner,Light Jig,Under 11,,
+2240,211SJ,0,Boys & Girls,Beginner,Slip Jig,Under 11,,
+2250,211SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 11,,
+2260,212RL,0,Boys & Girls,Beginner,Reel,Under 12,,
+2270,212LJ,0,Boys & Girls,Beginner,Light Jig,Under 12,,
+2280,212SJ,0,Boys & Girls,Beginner,Slip Jig,Under 12,,
+2290,212SS,0,Boys & Girls,Beginner,Single (Hop) Jig,Under 12,,
+2300,213RL,0,Boys & Girls,Beginner,Reel,12 & Over,,
+2310,213LJ,0,Boys & Girls,Beginner,Light Jig,12 & Over,,
+2320,213SJ,0,Boys & Girls,Beginner,Slip Jig,12 & Over,,
+2330,213SS,0,Boys & Girls,Beginner,Single (Hop) Jig,12 & Over,,
+2340,921,0,Men & Ladies,Adult Beginner,Reel,Adult,,
+2350,922,0,Men & Ladies,Adult Beginner,Light Jig,Adult,,
+2360,923,0,Men & Ladies,Adult Beginner,Slip Jig,Adult,,
+2370,926,0,Men & Ladies,Adult Beginner,Single (Hop) Jig,Adult,,
+2380,306RL,7,Boys & Girls,Advanced Beginner,Reel,Under 06 All,,
+2390,306LJ,5,Boys & Girls,Advanced Beginner,Light Jig,Under 06 All,,
+2400,306SJ,4,Boys & Girls,Advanced Beginner,Slip Jig,Under 06 All,,
+2410,306SS,1,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 06 All,,
+2420,306TJ,4,Boys & Girls,Advanced Beginner,Treble Jig,Under 06 All,,
+2430,306HP,0,Boys & Girls,Advanced Beginner,Hornpipe,Under 06 All,,
+2440,307RL,6,Boys & Girls,Advanced Beginner,Reel,Under 07,,
+2450,307LJ,6,Boys & Girls,Advanced Beginner,Light Jig,Under 07,,
+2460,307SJ,4,Boys & Girls,Advanced Beginner,Slip Jig,Under 07,,
+2470,307SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 07,,
+2480,307TJ,5,Boys & Girls,Advanced Beginner,Treble Jig,Under 07,,
+2490,307HP,1,Boys & Girls,Advanced Beginner,Hornpipe,Under 07,,
+2500,308RL,7,Boys & Girls,Advanced Beginner,Reel,Under 08,,
+2510,308LJ,9,Boys & Girls,Advanced Beginner,Light Jig,Under 08,,
+2520,308SJ,8,Boys & Girls,Advanced Beginner,Slip Jig,Under 08,,
+2530,308SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 08,,
+2540,308TJ,6,Boys & Girls,Advanced Beginner,Treble Jig,Under 08,,
+2550,308HP,4,Boys & Girls,Advanced Beginner,Hornpipe,Under 08,,
+2560,309RL,7,Boys & Girls,Advanced Beginner,Reel,Under 09,,
+2570,309LJ,4,Boys & Girls,Advanced Beginner,Light Jig,Under 09,,
+2580,309SJ,3,Boys & Girls,Advanced Beginner,Slip Jig,Under 09,,
+2590,309SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 09,,
+2600,309TJ,3,Boys & Girls,Advanced Beginner,Treble Jig,Under 09,,
+2610,309HP,6,Boys & Girls,Advanced Beginner,Hornpipe,Under 09,,
+2620,310RL,2,Boys & Girls,Advanced Beginner,Reel,Under 10,,
+2630,310LJ,2,Boys & Girls,Advanced Beginner,Light Jig,Under 10,,
+2640,310SJ,2,Boys & Girls,Advanced Beginner,Slip Jig,Under 10,,
+2650,310SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 10,,
+2660,310TJ,2,Boys & Girls,Advanced Beginner,Treble Jig,Under 10,,
+2670,310HP,4,Boys & Girls,Advanced Beginner,Hornpipe,Under 10,,
+2680,311RL,5,Boys & Girls,Advanced Beginner,Reel,Under 11,,
+2690,311LJ,4,Boys & Girls,Advanced Beginner,Light Jig,Under 11,,
+2700,311SJ,3,Boys & Girls,Advanced Beginner,Slip Jig,Under 11,,
+2710,311SS,1,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 11,,
+2720,311TJ,4,Boys & Girls,Advanced Beginner,Treble Jig,Under 11,,
+2730,311HP,6,Boys & Girls,Advanced Beginner,Hornpipe,Under 11,,
+2740,312RL,2,Boys & Girls,Advanced Beginner,Reel,Under 12,,
+2750,312LJ,2,Boys & Girls,Advanced Beginner,Light Jig,Under 12,,
+2760,312SJ,2,Boys & Girls,Advanced Beginner,Slip Jig,Under 12,,
+2770,312SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,Under 12,,
+2780,312TJ,2,Boys & Girls,Advanced Beginner,Treble Jig,Under 12,,
+2790,312HP,2,Boys & Girls,Advanced Beginner,Hornpipe,Under 12,,
+2800,313RL,1,Boys & Girls,Advanced Beginner,Reel,12 & Over,,
+2810,313LJ,2,Boys & Girls,Advanced Beginner,Light Jig,12 & Over,,
+2820,313SJ,2,Boys & Girls,Advanced Beginner,Slip Jig,12 & Over,,
+2830,313SS,0,Boys & Girls,Advanced Beginner,Single (Hop) Jig,12 & Over,,
+2840,313TJ,1,Boys & Girls,Advanced Beginner,Treble Jig,12 & Over,,
+2850,313HP,0,Boys & Girls,Advanced Beginner,Hornpipe,12 & Over,,
+2860,931,0,Men & Ladies,Adult Adv Beginner,Reel,Adult,,
+2870,932,0,Men & Ladies,Adult Adv Beginner,Light Jig,Adult,,
+2880,933,0,Men & Ladies,Adult Adv Beginner,Slip Jig,Adult,,
+2890,934,0,Men & Ladies,Adult Adv Beginner,Treble Jig,Adult,,
+2900,935,0,Men & Ladies,Adult Adv Beginner,Hornpipe,Adult,,
+2910,936,0,Men & Ladies,Adult Adv Beginner,Single (Hop) Jig,Adult,,
+2920,407RL,10,Boys & Girls,Novice,Reel,Under 07 All,,
+2930,407LJ,10,Boys & Girls,Novice,Light Jig,Under 07 All,,
+2940,407SJ,8,Boys & Girls,Novice,Slip Jig,Under 07 All,,
+2950,407SS,0,Boys & Girls,Novice,Single (Hop) Jig,Under 07 All,,
+2960,407TJ,6,Boys & Girls,Novice,Treble Jig,Under 07 All,Fast - 92,4
+,,,,,,,Slow - 73,2
+2970,407HP,1,Boys & Girls,Novice,Hornpipe,Under 07 All,Fast -138,1
+,,,,,,,Slow - 113,0
+2980,408RL,17,Boys & Girls,Novice,Reel,Under 08,,
+2990,408LJ,10,Boys & Girls,Novice,Light Jig,Under 08,,
+3000,408SJ,12,Boys & Girls,Novice,Slip Jig,Under 08,,
+3010,408SS,0,Boys & Girls,Novice,Single (Hop) Jig,Under 08,,
+3020,408TJ,10,Boys & Girls,Novice,Treble Jig,Under 08,Fast - 92,5
+,,,,,,,Slow - 73,5
+3030,408HP,3,Boys & Girls,Novice,Hornpipe,Under 08,Fast -138,2
+,,,,,,,Slow - 113,1
+3040,409RL,16,Boys & Girls,Novice,Reel,Under 09,,
+3050,409LJ,13,Boys & Girls,Novice,Light Jig,Under 09,,
+3060,409SJ,16,Boys & Girls,Novice,Slip Jig,Under 09,,
+3070,409SS,1,Boys & Girls,Novice,Single (Hop) Jig,Under 09,,
+3080,409TJ,11,Boys & Girls,Novice,Treble Jig,Under 09,Fast - 92,4
+,,,,,,,Slow - 73,7
+3090,409HP,8,Boys & Girls,Novice,Hornpipe,Under 09,Fast -138,5
+,,,,,,,Slow - 113,3
+3100,410RL,14,Boys & Girls,Novice,Reel,Under 10,,
+3110,410LJ,8,Boys & Girls,Novice,Light Jig,Under 10,,
+3120,410SJ,12,Boys & Girls,Novice,Slip Jig,Under 10,,
+3130,410SS,1,Boys & Girls,Novice,Single (Hop) Jig,Under 10,,
+3140,410TJ,12,Boys & Girls,Novice,Treble Jig,Under 10,Fast - 92,6
+,,,,,,,Slow - 73,6
+3150,410HP,5,Boys & Girls,Novice,Hornpipe,Under 10,Fast -138,4
+,,,,,,,Slow - 113,1
+3160,411RL,7,Boys & Girls,Novice,Reel,Under 11,,
+3170,411LJ,10,Boys & Girls,Novice,Light Jig,Under 11,,
+3180,411SJ,11,Boys & Girls,Novice,Slip Jig,Under 11,,
+3190,411SS,2,Boys & Girls,Novice,Single (Hop) Jig,Under 11,,
+3200,411TJ,11,Boys & Girls,Novice,Treble Jig,Under 11,Fast - 92,2
+,,,,,,,Slow - 73,9
+3210,411HP,6,Boys & Girls,Novice,Hornpipe,Under 11,Fast -138,2
+,,,,,,,Slow - 113,4
+3220,412RL,8,Boys & Girls,Novice,Reel,Under 12,,
+3230,412LJ,3,Boys & Girls,Novice,Light Jig,Under 12,,
+3240,412SJ,7,Boys & Girls,Novice,Slip Jig,Under 12,,
+3250,412SS,1,Boys & Girls,Novice,Single (Hop) Jig,Under 12,,
+3260,412TJ,6,Boys & Girls,Novice,Treble Jig,Under 12,Fast - 92,2
+,,,,,,,Slow - 73,4
+3270,412HP,5,Boys & Girls,Novice,Hornpipe,Under 12,Fast -138,3
+,,,,,,,Slow - 113,2
+3280,413RL,6,Boys & Girls,Novice,Reel,Under 13,,
+3290,413LJ,3,Boys & Girls,Novice,Light Jig,Under 13,,
+3300,413SJ,5,Boys & Girls,Novice,Slip Jig,Under 13,,
+3310,413SS,0,Boys & Girls,Novice,Single (Hop) Jig,Under 13,,
+3320,413TJ,9,Boys & Girls,Novice,Treble Jig,Under 13,Fast - 92,2
+,,,,,,,Slow - 73,7
+3330,413HP,6,Boys & Girls,Novice,Hornpipe,Under 13,Fast -138,3
+,,,,,,,Slow - 113,3
+3340,414RL,8,Boys & Girls,Novice,Reel,13 & Over,,
+3350,414LJ,2,Boys & Girls,Novice,Light Jig,13 & Over,,
+3360,414SJ,4,Boys & Girls,Novice,Slip Jig,13 & Over,,
+3370,414SS,0,Boys & Girls,Novice,Single (Hop) Jig,13 & Over,,
+3380,414TJ,6,Boys & Girls,Novice,Treble Jig,13 & Over,Fast - 92,0
+,,,,,,,Slow - 73,6
+3390,414HP,6,Boys & Girls,Novice,Hornpipe,13 & Over,Fast -138,1
+,,,,,,,Slow - 113,5
+3400,941,2,Men & Ladies,Adult Novice,Reel,Adult,,
+3410,942,3,Men & Ladies,Adult Novice,Light Jig,Adult,,
+3420,943,4,Men & Ladies,Adult Novice,Slip Jig,Adult,,
+3430,944,4,Men & Ladies,Adult Novice,Treble Jig,Adult,Fast - 92,0
+,,,,,,,Slow - 73,4
+3440,945,1,Men & Ladies,Adult Novice,Hornpipe,Adult,Fast -138,0
+,,,,,,,Slow - 113,1
+3450,946,0,Men & Ladies,Adult Novice,Single (Hop) Jig,Adult,,
+3460,508RL,6,Boys & Girls,Prizewinner,Reel,Under 08 All,,
+3470,508LJ,1,Boys & Girls,Prizewinner,Light Jig,Under 08 All,,
+3480,508SJ,8,Boys & Girls,Prizewinner,Slip Jig,Under 08 All,,
+3490,508SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 08 All,,
+3500,508TJ,4,Boys & Girls,Prizewinner,Treble Jig,Under 08 All,Fast - 92,0
+,,,,,,,Slow - 73,4
+3510,508HP,1,Boys & Girls,Prizewinner,Hornpipe,Under 08 All,Fast -138,0
+,,,,,,,Slow - 113,1
+3520,509RL,2,Boys & Girls,Prizewinner,Reel,Under 09,,
+3530,509LJ,1,Boys & Girls,Prizewinner,Light Jig,Under 09,,
+3540,509SJ,4,Boys & Girls,Prizewinner,Slip Jig,Under 09,,
+3550,509SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 09,,
+3560,509TJ,4,Boys & Girls,Prizewinner,Treble Jig,Under 09,Fast - 92,1
+,,,,,,,Slow - 73,3
+3570,509HP,0,Boys & Girls,Prizewinner,Hornpipe,Under 09,Fast -138,0
+,,,,,,,Slow - 113,0
+3580,510RL,6,Boys & Girls,Prizewinner,Reel,Under 10,,
+3590,510LJ,1,Boys & Girls,Prizewinner,Light Jig,Under 10,,
+3600,510SJ,6,Boys & Girls,Prizewinner,Slip Jig,Under 10,,
+3610,510SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 10,,
+3620,510TJ,8,Boys & Girls,Prizewinner,Treble Jig,Under 10,Fast - 92,0
+,,,,,,,Slow - 73,8
+3630,510HP,9,Boys & Girls,Prizewinner,Hornpipe,Under 10,Fast -138,2
+,,,,,,,Slow - 113,7
+3640,511RL,12,Boys & Girls,Prizewinner,Reel,Under 11,,
+3650,511LJ,0,Boys & Girls,Prizewinner,Light Jig,Under 11,,
+3660,511SJ,7,Boys & Girls,Prizewinner,Slip Jig,Under 11,,
+3670,511SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 11,,
+3680,511TJ,3,Boys & Girls,Prizewinner,Treble Jig,Under 11,Fast - 92,0
+,,,,,,,Slow - 73,3
+3690,511HP,5,Boys & Girls,Prizewinner,Hornpipe,Under 11,Fast -138,2
+,,,,,,,Slow - 113,3
+3700,512RL,9,Boys & Girls,Prizewinner,Reel,Under 12,,
+3710,512LJ,1,Boys & Girls,Prizewinner,Light Jig,Under 12,,
+3720,512SJ,10,Boys & Girls,Prizewinner,Slip Jig,Under 12,,
+3730,512SS,2,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 12,,
+3740,512TJ,10,Boys & Girls,Prizewinner,Treble Jig,Under 12,Fast - 92,0
+,,,,,,,Slow - 73,10
+3750,512HP,12,Boys & Girls,Prizewinner,Hornpipe,Under 12,Fast -138,1
+,,,,,,,Slow - 113,11
+3760,513RL,8,Boys & Girls,Prizewinner,Reel,Under 13,,
+3770,513LJ,0,Boys & Girls,Prizewinner,Light Jig,Under 13,,
+3780,513SJ,12,Boys & Girls,Prizewinner,Slip Jig,Under 13,,
+3790,513SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 13,,
+3800,513TJ,5,Boys & Girls,Prizewinner,Treble Jig,Under 13,Fast - 92,0
+,,,,,,,Slow - 73,5
+3810,513HP,9,Boys & Girls,Prizewinner,Hornpipe,Under 13,Fast -138,0
+,,,,,,,Slow - 113,9
+3820,514RL,6,Boys & Girls,Prizewinner,Reel,Under 14,,
+3830,514LJ,1,Boys & Girls,Prizewinner,Light Jig,Under 14,,
+3840,514SJ,8,Boys & Girls,Prizewinner,Slip Jig,Under 14,,
+3850,514SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 14,,
+3860,514TJ,6,Boys & Girls,Prizewinner,Treble Jig,Under 14,Fast - 92,0
+,,,,,,,Slow - 73,6
+3870,514HP,3,Boys & Girls,Prizewinner,Hornpipe,Under 14,Fast -138,0
+,,,,,,,Slow - 113,3
+3880,515RL,2,Boys & Girls,Prizewinner,Reel,Under 15,,
+3890,515LJ,0,Boys & Girls,Prizewinner,Light Jig,Under 15,,
+3900,515SJ,3,Boys & Girls,Prizewinner,Slip Jig,Under 15,,
+3910,515SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 15,,
+3920,515TJ,2,Boys & Girls,Prizewinner,Treble Jig,Under 15,Fast - 92,0
+,,,,,,,Slow - 73,2
+3930,515HP,3,Boys & Girls,Prizewinner,Hornpipe,Under 15,Fast -138,0
+,,,,,,,Slow - 113,3
+3940,516RL,3,Boys & Girls,Prizewinner,Reel,Under 16,,
+3950,516LJ,0,Boys & Girls,Prizewinner,Light Jig,Under 16,,
+3960,516SJ,3,Boys & Girls,Prizewinner,Slip Jig,Under 16,,
+3970,516SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,Under 16,,
+3980,516TJ,4,Boys & Girls,Prizewinner,Treble Jig,Under 16,Fast - 92,0
+,,,,,,,Slow - 73,4
+3990,516HP,1,Boys & Girls,Prizewinner,Hornpipe,Under 16,Fast -138,0
+,,,,,,,Slow - 113,1
+4000,517RL,2,Boys & Girls,Prizewinner,Reel,16 & Over,,
+4010,517LJ,0,Boys & Girls,Prizewinner,Light Jig,16 & Over,,
+4020,517SJ,3,Boys & Girls,Prizewinner,Slip Jig,16 & Over,,
+4030,517SS,0,Boys & Girls,Prizewinner,Single (Hop) Jig,16 & Over,,
+4040,517TJ,3,Boys & Girls,Prizewinner,Treble Jig,16 & Over,Fast - 92,0
+,,,,,,,Slow - 73,3
+4050,517HP,1,Boys & Girls,Prizewinner,Hornpipe,16 & Over,Fast -138,0
+,,,,,,,Slow - 113,1
+4060,951,1,Men & Ladies,Adult Prizewinner,Reel,Adult,,
+4070,952,0,Men & Ladies,Adult Prizewinner,Light Jig,Adult,,
+4080,953,1,Men & Ladies,Adult Prizewinner,Slip Jig,Adult,,
+4090,954,0,Men & Ladies,Adult Prizewinner,Single (Hop) Jig,Adult,,
+4100,955,1,Men & Ladies,Adult Prizewinner,Treble Jig,Adult,Fast - 92,0
+,,,,,,,Slow - 73,1
+4110,956,0,Men & Ladies,Adult Prizewinner,Hornpipe,Adult,Fast -138,0
+,,,,,,,Slow - 113,0
+4120,608PC,1,Boys & Girls,Preliminary,2 Rounds,Under 08 All,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4130,609PC,9,Boys & Girls,Preliminary,2 Rounds,Under 09,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,9
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4140,610PC,5,Boys & Girls,Preliminary,2 Rounds,Under 10,Hornpipe - Reel,4
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4150,611PC,9,Boys & Girls,Preliminary,2 Rounds,Under 11,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,8
+4160,612PC,14,Boys & Girls,Preliminary,2 Rounds,Under 12,Hornpipe - Reel,14
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4170,613PC,12,Boys & Girls,Preliminary,2 Rounds,Under 13,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,3
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,9
+4180,614PC,10,Boys & Girls,Preliminary,2 Rounds,Under 14,Hornpipe - Reel,10
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4190,615PC,6,Boys & Girls,Preliminary,2 Rounds,Under 15,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,6
+4200,616PC,2,Boys & Girls,Preliminary,2 Rounds,Under 16,Hornpipe - Reel,2
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4210,617PC,3,Boys & Girls,Preliminary,2 Rounds,Under 17,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,3
+4220,618PC,2,Boys & Girls,Preliminary,2 Rounds,Under 18,Hornpipe - Reel,2
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4230,619PC,6,Men & Ladies,Preliminary,2 Rounds,18 & Over,Hornpipe - Reel,2
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,3
+4240,709OC,1,Girls,Champion,3 Rounds,Under 09 All,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4250,710OC,4,Girls,Champion,3 Rounds,Under 10,Hornpipe - Reel,4
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4260,711OC,7,Girls,Champion,3 Rounds,Under 11,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,7
+4270,712OC,6,Girls,Champion,3 Rounds,Under 12,Hornpipe - Reel,6
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4280,713OC,8,Girls,Champion,3 Rounds,Under 13,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,8
+4290,714OC,12,Girls,Champion,3 Rounds,Under 14,Hornpipe - Reel,12
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4300,715OC,16,Girls,Champion,3 Rounds,Under 15,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,15
+4310,716OC,11,Girls,Champion,3 Rounds,Under 16,Hornpipe - Reel,11
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4320,717OC,12,Girls,Champion,3 Rounds,Under 17,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,12
+4330,718OC,6,Girls,Champion,3 Rounds,Under 18,Hornpipe - Reel,6
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4340,720OC,7,Girls,Champion,3 Rounds,Under 20 / 2 yr,Hornpipe - Reel,5
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,2
+4350,721OC,1,Girls,Champion,3 Rounds,Under 21,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,1
+4360,723OC,0,Girls,Champion,3 Rounds,Under 23 / 2 yr,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4370,724OC,6,Ladies,Champion,3 Rounds,23 & Over,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,6
+4380,809OC,0,Boys,Champion,3 Rounds,Under 09 All,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4390,811OC,2,Boys,Champion,3 Rounds,Under 11 / 2 yr,Hornpipe - Reel,1
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4400,813OC,1,Boys,Champion,3 Rounds,Under 13 / 2 yr,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4410,815OC,1,Boys,Champion,3 Rounds,Under 15 / 2 yr,Hornpipe - Reel,1
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4420,817OC,1,Boys,Champion,3 Rounds,Under 17 / 2 yr,Hornpipe - Reel,1
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4430,818OC,5,Men,Champion,3 Rounds,17 & Over,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,5
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,0
+4440,990AC,5,Men & Ladies,Adult Championship,3 Rounds,Adult under 30,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,4
+4450,991AC,3,Men & Ladies,Adult Championship,3 Rounds,Adult U40 / 10 yr,Hornpipe - Reel,0
+,,,,,,,Treble Jig - Reel,0
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,3
+4460,992AC,9,Men & Ladies,Adult Championship,3 Rounds,Adult 40 & Over,Hornpipe - Reel,1
+,,,,,,,Treble Jig - Reel,1
+,,,,,,,Hornpipe - Slip Jig,0
+,,,,,,,Treble Jig - Slip Jig,7
+4500,7TS,2,Boys & Girls,All Levels,Traditional Set,Under 07 All,St Patricks Day,2
+,,,,,,,Blackbird,0
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4510,8TS,10,Boys & Girls,All Levels,Traditional Set,Under 08,St Patricks Day,9
+,,,,,,,Blackbird,1
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4520,9TS,17,Boys & Girls,All Levels,Traditional Set,Under 09,St Patricks Day,15
+,,,,,,,Blackbird,2
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4530,10TS,11,Boys & Girls,All Levels,Traditional Set,Under 10,St Patricks Day,7
+,,,,,,,Blackbird,2
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,2
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4540,11TS,15,Boys & Girls,All Levels,Traditional Set,Under 11,St Patricks Day,14
+,,,,,,,Blackbird,1
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4550,12TS,14,Boys & Girls,All Levels,Traditional Set,Under 12,St Patricks Day,9
+,,,,,,,Blackbird,0
+,,,,,,,Job of Journeywork,1
+,,,,,,,Garden of Daisies,2
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,1
+,,,,,,,Three Sea Captains,1
+4560,13TS,12,Boys & Girls,All Levels,Traditional Set,Under 13,St Patricks Day,5
+,,,,,,,Blackbird,1
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,1
+,,,,,,,Jock to the Fair,4
+,,,,,,,King of the Fairies,1
+,,,,,,,Three Sea Captains,0
+4570,14TS,7,Boys & Girls,All Levels,Traditional Set,Under 14,St Patricks Day,3
+,,,,,,,Blackbird,2
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,2
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4580,15TS,4,Boys & Girls,All Levels,Traditional Set,Under 15,St Patricks Day,0
+,,,,,,,Blackbird,2
+,,,,,,,Job of Journeywork,1
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,1
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4590,16TS,1,Boys & Girls,All Levels,Traditional Set,Under 16,St Patricks Day,0
+,,,,,,,Blackbird,0
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,1
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4600,17TS,1,Boys & Girls,All Levels,Traditional Set,Under 17,St Patricks Day,1
+,,,,,,,Blackbird,0
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4610,18TS,7,Boys & Girls,All Levels,Traditional Set,17 & Over,St Patricks Day,1
+,,,,,,,Blackbird,1
+,,,,,,,Job of Journeywork,0
+,,,,,,,Garden of Daisies,1
+,,,,,,,Jock to the Fair,0
+,,,,,,,King of the Fairies,3
+,,,,,,,Three Sea Captains,1
+4620,19TS,5,Men & Ladies,All Levels,Traditional Set,Adult,St Patricks Day,2
+,,,,,,,Blackbird,0
+,,,,,,,Job of Journeywork,1
+,,,,,,,Garden of Daisies,0
+,,,,,,,Jock to the Fair,2
+,,,,,,,King of the Fairies,0
+,,,,,,,Three Sea Captains,0
+4630,4U9,2,Boys & Girls,Team,4 Hand,Under 09 All,,
+4640,4U11,3,Boys & Girls,Team,4 Hand,Under 11 All,,
+4650,4U13,1,Boys & Girls,Team,4 Hand,Under 13 All,,
+4660,4U16,0,Boys & Girls,Team,4 Hand,Under 16 All,,
+4670,4U19,1,Boys & Girls,Team,4 Hand,Under 19 All,,
+4680,419O,0,Boys & Girls,Team,4 Hand,19 & Over,,
+4690,4A,3,Men & Ladies,Team,4 Hand,Adult,,
+4700,8U9,1,Boys & Girls,Team,8 Hand,Under 09 All,,
+4710,8U11,1,Boys & Girls,Team,8 Hand,Under 11 All,,
+4720,8U13,0,Boys & Girls,Team,8 Hand,Under 13 All,,
+4730,8U16,0,Boys & Girls,Team,8 Hand,Under 16 All,,
+4740,8U19,0,Boys & Girls,Team,8 Hand,Under 19 All,,
+4750,819O,0,Boys & Girls,Team,8 Hand,19 & Over,,
+4760,8A,2,Men & Ladies,Team,8 Hand,Adult,,
